@@ -4,15 +4,19 @@
 [![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/TieHa6688/makefun-word-game/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
 [![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/TieHa6688/makefun-word-game/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
 
-Wordforge, a small anagram word game: unscramble the hidden word against a 60-second clock, with hints, streaks and levels.
+Wordforge — Anagram Duel: a small browser word game. Unscramble the hidden word against a 60-second clock, with hints, streaks and levels. The how-to-play panel in the game shows the rules, the controls and the anagram twist.
 
-## Run it
+## Play it
+
+Serve the `game/` folder with any static HTTP server and open `index.html` in a desktop browser, or open `game/index.html` directly. No install and no network needed.
+
+## Hand it in
 
 ```sh
-python3 main.py
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Then open the generated entry.html in a browser.
+This copies `game/` and `screenshots/` into `out/` and writes `out/dossier.json`.
 
 ---
 
