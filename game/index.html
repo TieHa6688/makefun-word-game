@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wordforge — Anagram Duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Wordforge</h1>
+  <p class="tagline">Anagram Duel: unscramble the hidden word before the clock runs out.</p>
+
+  <section class="howto" aria-label="How to play">
+    <h2>How to play</h2>
+    <ul>
+      <li><b>Rules:</b> each round shows one scrambled word. Type the real word before the 60-second clock ends.</li>
+      <li><b>Controls:</b> type your guess, press <b>Enter</b> or <b>Guess</b>. <b>Hint</b> shows a clue for −5 points. <b>Skip</b> reveals the word and moves on. <b>Restart</b> starts a fresh duel.</li>
+      <li><b>The twist:</b> every round is an anagram — the same letters, rearranged. Longer words score more, correct streaks multiply your points, and every 5-streak raises your level and adds 10 seconds.</li>
+    </ul>
+  </section>
+
+  <section class="card" aria-label="Game">
+    <div class="scramble" id="scramble">······</div>
+    <div class="hint" id="hint"></div>
+    <div class="row">
+      <input id="guess" placeholder="type the word" autocomplete="off" aria-label="Your guess">
+      <button id="go">Guess</button>
+    </div>
+    <div class="row">
+      <button class="ghost" id="hintBtn">Hint (−5)</button>
+      <button class="ghost" id="skip">Skip</button>
+      <button class="ghost" id="restart">Restart</button>
+    </div>
+    <div id="msg" role="status"></div>
+    <div class="stats">
+      <span>Score <b id="score">0</b></span>
+      <span>Streak <b id="streak">0</b></span>
+      <span>Time <b id="time">60</b>s</span>
+      <span>Level <b id="level">1</b></span>
+    </div>
+  </section>
+</main>
+<script src="game.js"></script>
+</body>
+</html>

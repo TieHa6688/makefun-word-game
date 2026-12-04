@@ -1,0 +1,67 @@
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #14161f;
+  color: #f2f2f5;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+main { max-width: 640px; width: 94%; padding: 28px 0 44px; }
+h1 { font-size: 34px; margin: 0 0 4px; letter-spacing: 0.5px; }
+.tagline { color: #a7abc0; margin: 0 0 18px; font-size: 16px; }
+.howto {
+  background: #1a1d2b;
+  border: 1px solid #2c3047;
+  border-radius: 14px;
+  padding: 14px 18px 6px;
+  margin-bottom: 16px;
+}
+.howto h2 { font-size: 17px; margin: 2px 0 8px; }
+.howto ul { margin: 0 0 10px; padding-left: 18px; color: #c9ccdd; font-size: 14.5px; line-height: 1.55; }
+.card {
+  background: #1e2130;
+  border: 1px solid #2c3047;
+  border-radius: 14px;
+  padding: 22px;
+}
+.scramble {
+  font-size: 44px;
+  letter-spacing: 10px;
+  text-align: center;
+  font-weight: 700;
+  margin: 10px 0 4px;
+}
+.hint { text-align: center; color: #a7abc0; min-height: 20px; font-size: 15px; }
+.row { display: flex; gap: 8px; margin-top: 12px; }
+input {
+  flex: 1;
+  font-size: 18px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #3a3f5c;
+  background: #14161f;
+  color: #f2f2f5;
+  text-transform: lowercase;
+}
+button {
+  font-size: 16px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 0;
+  background: #5b6cff;
+  color: #fff;
+  cursor: pointer;
+}
+button.ghost { background: #2c3047; }
+button:disabled { opacity: 0.45; cursor: default; }
+#msg { min-height: 26px; margin-top: 12px; font-weight: 600; font-size: 16px; }
+.good { color: #5fd68b; }
+.bad { color: #ff7b7b; }
+.stats {
+  display: flex;
+  justify-content: space-between;
+  color: #a7abc0;
+  margin: 14px 2px 0;
+  font-size: 15px;
+}
+.stats b { color: #f2f2f5; }
